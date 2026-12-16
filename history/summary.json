@@ -4,16 +4,16 @@
     "url": "https://assistance.oncloud.fr/",
     "icon": "https://icons.duckduckgo.com/ip3/assistance.oncloud.fr.ico",
     "slug": "assistance-on-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 867,
+    "time": 868,
     "timeDay": 826,
     "timeWeek": 1016,
-    "timeMonth": 1004,
+    "timeMonth": 992,
     "timeYear": 931,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 642,
     "timeDay": 499,
     "timeWeek": 766,
-    "timeMonth": 698,
+    "timeMonth": 694,
     "timeYear": 671,
     "dailyMinutesDown": {}
   }
