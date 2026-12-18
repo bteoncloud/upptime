@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/assistance.oncloud.fr.ico",
     "slug": "assistance-on-cloud",
     "status": "down",
-    "uptime": "99.80%",
-    "uptimeDay": "9.73%",
-    "uptimeWeek": "87.10%",
-    "uptimeMonth": "97.03%",
-    "uptimeYear": "99.75%",
+    "uptime": "99.73%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "73.24%",
+    "uptimeMonth": "93.84%",
+    "uptimeYear": "99.49%",
     "time": 869,
     "timeDay": 0,
-    "timeWeek": 991,
-    "timeMonth": 992,
-    "timeYear": 931,
+    "timeWeek": 1027,
+    "timeMonth": 979,
+    "timeYear": 932,
     "dailyMinutesDown": {
-      "2026-12-17": 233,
+      "2026-12-18": 191,
+      "2026-12-17": 1440,
       "2026-12-16": 1066
     }
   },
@@ -32,10 +33,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 644,
-    "timeDay": 1003,
-    "timeWeek": 796,
-    "timeMonth": 714,
-    "timeYear": 673,
+    "timeDay": 875,
+    "timeWeek": 826,
+    "timeMonth": 717,
+    "timeYear": 674,
     "dailyMinutesDown": {}
   }
 ]
